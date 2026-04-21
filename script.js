@@ -1,4 +1,4 @@
-const API_KEY = "YOUR_GNEWS_API_KEY";
+const API_KEY = "fe2d7ea4e885a894706990a946e4323c";
 const url = "https://gnews.io/api/v4/search?q=";
 
 window.addEventListener("load", () => fetchNews("India"));
