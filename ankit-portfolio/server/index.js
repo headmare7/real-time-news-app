@@ -9,6 +9,8 @@ import { fileURLToPath } from "node:url";
 import Message from "./models/Message.js";
 
 const app = express();
+// Render sits behind one trusted proxy; this lets rate limiting read visitor IPs correctly.
+app.set("trust proxy", 1);
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
 const port = process.env.PORT || 5000;
